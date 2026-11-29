@@ -1,7 +1,7 @@
 url: https://tuckwall.com/healthz
-status: up
-code: 200
-responseTime: 593
-lastUpdated: 2026-11-29T03:35:47.252Z
+status: down
+code: 502
+responseTime: 3480
+lastUpdated: 2026-11-29T18:53:36.516Z
 startTime: 2026-11-11T09:34:25.347Z
 generator: Upptime <https://github.com/upptime/upptime>
