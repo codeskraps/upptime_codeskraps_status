@@ -49,8 +49,6 @@ sites:
       - codeskraps
   - name: Clock-in
     url: https://clock.codeskraps.com
-  - name: Copytrade
-    url: https://copy.codeskraps.com
   - name: FreqDroid
     url: https://freqdroid.com
   - name: FreqDroid Push
