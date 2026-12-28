@@ -24,7 +24,9 @@ sites:
   - name: codeskraps.com
     url: https://codeskraps.com
   - name: Repo
-    url: https://git.codeskraps.com/codeskraps   # Gogs; repo.codeskraps.com only redirects here
+    # The public project pages (gitshelf). A files page, because only gitshelf makes those.
+    # Gogs itself is private; mysystem me/health.py watches it.
+    url: https://codeskraps.com/projects/weekly-weather/files/
   - name: Vaultwarden
     url: https://vault.codeskraps.com/alive
   - name: Taxchain
