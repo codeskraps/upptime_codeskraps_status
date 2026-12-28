@@ -1,7 +1,7 @@
 url: https://vault.codeskraps.com/alive
-status: up
-code: 200
-responseTime: 575
-lastUpdated: 2026-12-28T11:49:31.091Z
+status: down
+code: 502
+responseTime: 528
+lastUpdated: 2026-12-28T12:20:26.275Z
 startTime: 2026-10-01T15:29:34.691Z
 generator: Upptime <https://github.com/upptime/upptime>
